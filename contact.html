@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせ - ウェブサク</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <a href="index.html" class="header__logo-link">
+                    <img src="images/logo.png" alt="WebSaku" class="header__logo-img">
+                </a>
+            </div>
+            
+            <nav class="header__nav" id="headerNav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="index.html#about" class="header__nav-link">サービス</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index.html#works" class="header__nav-link">制作事例</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index.html#price" class="header__nav-link">料金</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="contact.html" class="header__nav-link">お問い合わせ</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header__cta">
+                <a href="contact.html" class="btn btn--primary btn--header">無料相談</a>
+            </div>
+            
+            <button class="header__menu-toggle" id="menuToggle" aria-label="メニューを開く">
+                <span class="header__menu-icon"></span>
+                <span class="header__menu-icon"></span>
+                <span class="header__menu-icon"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- お問い合わせセクション -->
+    <section class="section section--contact section--contact-page">
+        <div class="container">
+            <div class="section__header">
+                <h1 class="section__title">お問い合わせ</h1>
+                <p class="section__subtitle">まずは無料相談から。お気軽にお問い合わせください</p>
+            </div>
+            
+            <div class="contact__content">
+                <form class="contact-form" id="contactForm">
+                    <div class="contact-form__row">
+                        <div class="contact-form__group">
+                            <label for="name" class="contact-form__label">お名前 <span class="contact-form__required">必須</span></label>
+                            <input type="text" id="name" name="name" class="contact-form__input" required>
+                        </div>
+                        
+                        <div class="contact-form__group">
+                            <label for="email" class="contact-form__label">メールアドレス <span class="contact-form__required">必須</span></label>
+                            <input type="email" id="email" name="email" class="contact-form__input" required>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form__row">
+                        <div class="contact-form__group">
+                            <label for="company" class="contact-form__label">会社名・店舗名</label>
+                            <input type="text" id="company" name="company" class="contact-form__input">
+                        </div>
+                        
+                        <div class="contact-form__group">
+                            <label for="phone" class="contact-form__label">電話番号</label>
+                            <input type="tel" id="phone" name="phone" class="contact-form__input">
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form__group">
+                        <label for="plan" class="contact-form__label">ご希望のプラン</label>
+                        <select id="plan" name="plan" class="contact-form__input">
+                            <option value="">選択してください</option>
+                            <option value="standard">スタンダード</option>
+                            <option value="premium">プレミアム</option>
+                            <option value="enterprise">エンタープライズ</option>
+                        </select>
+                    </div>
+                    
+                    <div class="contact-form__group">
+                        <label for="message" class="contact-form__label">お問い合わせ内容 <span class="contact-form__required">必須</span></label>
+                        <textarea id="message" name="message" rows="6" class="contact-form__input contact-form__textarea" required></textarea>
+                    </div>
+                    
+                    <div class="contact-form__submit">
+                        <button type="submit" class="btn btn--primary btn--large">送信する</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <img src="images/logo.png" alt="WebSaku" class="footer__logo-img">
+                </div>
+                <p class="footer__copyright">&copy; 2026 WebSaku. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ハンバーガーメニューのトグル機能
+        const menuToggle = document.getElementById('menuToggle');
+        const headerNav = document.getElementById('headerNav');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            headerNav.classList.toggle('active');
+        });
+
+        // メニューリンクをクリックしたらメニューを閉じる
+        const navLinks = document.querySelectorAll('.header__nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                headerNav.classList.remove('active');
+            });
+        });
+
+        // スクロール時のヘッダー背景変更
+        let lastScroll = 0;
+        const header = document.querySelector('.header');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 50) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.15)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // お問い合わせフォーム送信
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('お問い合わせありがとうございます。内容を確認次第、ご連絡いたします。');
+                this.reset();
+            });
+        }
+    </script>
+
+</body>
+</html>

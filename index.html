@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ウェブサク - 初期費用・月額費用の常識を破壊するWeb制作</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <a href="/" class="header__logo-link">
+                    <img src="images/logo.png" alt="WebSaku" class="header__logo-img">
+                </a>
+            </div>
+            
+            <nav class="header__nav" id="headerNav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="#about" class="header__nav-link">サービス</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#works" class="header__nav-link">制作事例</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#price" class="header__nav-link">料金</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#contact" class="header__nav-link">お問い合わせ</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header__cta">
+                <a href="/contact.html" class="btn btn--primary btn--header">無料相談</a>
+            </div>
+            
+            <button class="header__menu-toggle" id="menuToggle" aria-label="メニューを開く">
+                <span class="header__menu-icon"></span>
+                <span class="header__menu-icon"></span>
+                <span class="header__menu-icon"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__container">
+            <div class="hero__content-left">
+                <h1 class="hero__title">
+                    初期費用・月額費用の<br class="sp-only"><br class="pc-only">常識を破壊する。
+                </h1>
+                
+                <div class="hero__description-block">
+                    <img src="images/logo.png" alt="WebSaku" class="hero__logo">
+                    <p class="hero__description">
+                        圧倒的なスピード、高品質のデザイン、<br class="sp-only">破壊的な低コストを同時に実現します。
+                    </p>
+                </div>
+                
+                <!-- スマホ版：バッジを端末画像の上に配置 -->
+                <div class="hero__badges hero__badges--mobile">
+                    <img src="images/badge_1.png" alt="コスパ満足度 No.1" class="hero__badge">
+                    <img src="images/badge_2.png" alt="小規模事業者が選ぶWeb制作 No.1" class="hero__badge">
+                    <img src="images/badge_3.png" alt="リスクゼロ導入実績 No.1" class="hero__badge">
+                </div>
+                
+                <!-- スマホ版：端末画像を「実現します」の下に配置 -->
+                <div class="hero__device-image-mobile">
+                    <img src="images/image_5.png" alt="ウェブサク制作事例のPCとスマホ画面イメージ" class="hero__device-image">
+                </div>
+                
+                <p class="hero__sub-copy">
+                    信頼にこだわる公式Web制作、店舗のデジタル資産化を実現します。
+                </p>
+                
+                <div class="hero__badges hero__badges--desktop-inline">
+                    <img src="images/badge_1.png" alt="コスパ満足度 No.1" class="hero__badge">
+                    <img src="images/badge_2.png" alt="小規模事業者が選ぶWeb制作 No.1" class="hero__badge">
+                    <img src="images/badge_3.png" alt="リスクゼロ導入実績 No.1" class="hero__badge">
+                </div>
+                
+                <div class="hero__cta">
+                    <p class="hero__cta-micro-copy">＼ 完全無料でデモHPを制作致します ／</p>
+                    <div class="hero__cta-buttons">
+                        <a href="/contact.html" class="btn btn--primary btn--large">今すぐ無料サイトを依頼</a>
+                        <a href="/contact.html" class="btn btn--secondary">お問い合わせ</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero__content-right">
+                <img src="images/image_5.png" alt="ウェブサク制作事例のPCとスマホ画面イメージ" class="hero__device-image">
+                <div class="hero__badges hero__badges--desktop">
+                    <img src="images/badge_1.png" alt="コスパ満足度 No.1" class="hero__badge">
+                    <img src="images/badge_2.png" alt="小規模事業者が選ぶWeb制作 No.1" class="hero__badge">
+                    <img src="images/badge_3.png" alt="リスクゼロ導入実績 No.1" class="hero__badge">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 「ウェブサク」とは -->
+    <section id="about" class="section section--about">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">「ウェブサク」とは</h2>
+            </div>
+            <div class="about__content">
+                <p class="about__text">
+                    飲食店・小規模事業者に特化した、業界常識を覆す「<strong>5万円（税別）買い切り</strong>」のWeb制作サービスです。
+                    完成デザインを見てから導入を決める「先行提案型」の採用により、制作上の失敗リスクをゼロにし、<br class="pc-only">
+                    ランニングコストのかからない「店舗のデジタル資産」を提供します。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ウェブサクが選ばれる3つの理由 -->
+    <section class="section section--reasons">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">ウェブサクが選ばれる3つの理由</h2>
+            </div>
+            
+            <div class="reasons__grid">
+                <div class="reason-card">
+                    <div class="reason-card__number">①</div>
+                    <h3 class="reason-card__title">初期費用 相場の1/10以下。「5万円」の衝撃価格。</h3>
+                    <p class="reason-card__description">無駄な工程を省くことで、高品質のデザインを業界常識外の低価格で実現。まずは負担なくスタートできます。</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-card__number">②</div>
+                    <h3 class="reason-card__title">維持費用 月額ランニングコスト「0円」</h3>
+                    <p class="reason-card__description">解約しにくいサブスク契約は一切なし。WebSakuへの月額支払いは発生しません。</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-card__number">③</div>
+                    <h3 class="reason-card__title">制作リスクは完全「ゼロ」。見てから決める「先行提案型」</h3>
+                    <p class="reason-card__description">「お金を払ったのにイメージと違う…」そんな失敗はさせません。完成したデザインを確認し、納得してから購入できるため安心です。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 制作事例セクション -->
+    <section id="works" class="section section--works">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">制作事例</h2>
+                <p class="section__subtitle">お客様のビジネスを成功に導いた実績</p>
+            </div>
+            
+            <div class="works__grid">
+                <div class="work-card">
+                    <div class="work-card__image">
+                        <img src="images/work1.png" alt="制作事例1" class="work-card__img">
+                    </div>
+                    <div class="work-card__content">
+                        <h3 class="work-card__title">飲食店向けWebサイト</h3>
+                        <p class="work-card__description">オーダーシステム連携により、売上30%向上を実現</p>
+                        <ul class="work-card__tags">
+                            <li class="work-card__tag">レスポンシブ</li>
+                            <li class="work-card__tag">EC連携</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="work-card">
+                    <div class="work-card__image">
+                        <img src="images/work2.png" alt="制作事例2" class="work-card__img">
+                    </div>
+                    <div class="work-card__content">
+                        <h3 class="work-card__title">美容サロン向けサイト</h3>
+                        <p class="work-card__description">予約システム導入で顧客獲得コストを50%削減</p>
+                        <ul class="work-card__tags">
+                            <li class="work-card__tag">予約システム</li>
+                            <li class="work-card__tag">SEO対策</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="work-card">
+                    <div class="work-card__image">
+                        <img src="images/work3.png" alt="制作事例3" class="work-card__img">
+                    </div>
+                    <div class="work-card__content">
+                        <h3 class="work-card__title">小売店向けECサイト</h3>
+                        <p class="work-card__description">オンライン販売開始により、新規顧客を200%増加</p>
+                        <ul class="work-card__tags">
+                            <li class="work-card__tag">ECサイト</li>
+                            <li class="work-card__tag">決済連携</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ウェブサクが「5万円」を実現できる理由 -->
+    <section class="section section--points">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">ウェブサクが「5万円」を実現できる理由</h2>
+            </div>
+            
+            <div class="points__list">
+                <div class="point-item">
+                    <div class="point-item__number">01</div>
+                    <div class="point-item__content">
+                        <h3 class="point-item__title">「無料デモ」の先行提案で会議コストを全廃</h3>
+                        <p class="point-item__description">従来の長引くヒアリングや打ち合わせを廃止し、最初に店舗の「デモサイト」を無料で制作・提示します。お客様は完成品を見て判断するだけ。「作ってみないと分からない」リスクと、見えないものを作るための膨大な時間をゼロにしました。</p>
+                    </div>
+                </div>
+                
+                <div class="point-item">
+                    <div class="point-item__number">02</div>
+                    <div class="point-item__content">
+                        <h3 class="point-item__title">過剰なシステムを排除しコストを最適化</h3>
+                        <p class="point-item__description">高額な見積もりの要因となる、独自の予約・決済システムの開発を行いません。数十万円のコストがかかる過剰な機能を省き、店舗運営に不可欠な機能だけに絞り込むことで、品質を維持したまま大幅な低価格を実現しました。</p>
+                    </div>
+                </div>
+                
+                <div class="point-item">
+                    <div class="point-item__number">03</div>
+                    <div class="point-item__content">
+                        <h3 class="point-item__title">独自開発の「型」で作業時間を大幅圧縮</h3>
+                        <p class="point-item__description">ゼロからの制作ではなく、プロと共同開発した「ウェブサク」独自の型を採用しています。集客に強いデザイン型をベースにすることで、品質を落とさずに作業工程を大幅に短縮。削減した工数はすべて価格としてお客様に還元しています。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金セクション -->
+    <section id="price" class="section section--price">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">料金</h2>
+                <p class="section__subtitle">業界常識を覆す「5万円（税別）買い切り」</p>
+            </div>
+            
+            <div class="price__single">
+                <div class="price-card price-card--single">
+                    <div class="price-card__header">
+                        <div class="price-card__logo">
+                            <img src="images/logo.png" alt="WebSaku" class="price-card__logo-img">
+                        </div>
+                        <div class="price-card__price">
+                            <span class="price-card__amount">買い切り価格</span>
+                            <span class="price-card__number">50,000円<span class="price-card__tax">（税別）</span></span>
+                        </div>
+                        <div class="price-card__note">月額ランニングコスト 0円</div>
+                    </div>
+                    <ul class="price-card__features">
+                        <li class="price-card__feature">レスポンシブ対応（PC・スマホ・タブレット）</li>
+                        <li class="price-card__feature">先行提案型（完成デザインを確認してから購入）</li>
+                        <li class="price-card__feature">店舗運営に不可欠な機能を搭載</li>
+                        <li class="price-card__feature">制作リスク完全ゼロ</li>
+                        <li class="price-card__feature">サブスク契約なし</li>
+                        <li class="price-card__feature">店舗のデジタル資産として所有可能</li>
+                    </ul>
+                    <a href="#contact" class="price-card__button price-card__button--featured">今すぐ無料デモを依頼</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 他社サービスとの比較セクション -->
+    <section class="section section--comparison">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">他社サービスとの比較</h2>
+                <p class="section__subtitle">ウェブサクが選ばれる理由を比較で確認</p>
+            </div>
+            
+            <div class="comparison__table-wrapper">
+                <table class="comparison__table">
+                    <thead>
+                        <tr>
+                            <th class="comparison__item">比較項目</th>
+                            <th class="comparison__cell comparison__cell--websaku">
+                                <img src="images/logo.png" alt="WebSaku" class="comparison__logo">
+                            </th>
+                            <th class="comparison__cell">サブスク・リース型<br><span class="comparison__company">(A社)</span></th>
+                            <th class="comparison__cell">一般的な大手制作会社<br><span class="comparison__company">(B社)</span></th>
+                            <th class="comparison__cell">DIY・自作ツール<br><span class="comparison__company">(Wixなど)</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="comparison__item">初期費用</td>
+                            <td class="comparison__cell comparison__cell--websaku">
+                                <strong>50,000円<br><span class="comparison__tax">(税別)</span></strong>
+                            </td>
+                            <td class="comparison__cell">0円〜5万円</td>
+                            <td class="comparison__cell">30万〜100万円</td>
+                            <td class="comparison__cell">0円</td>
+                        </tr>
+                        <tr>
+                            <td class="comparison__item">月額費用</td>
+                            <td class="comparison__cell comparison__cell--websaku">
+                                <strong>0円</strong>
+                            </td>
+                            <td class="comparison__cell">5,000円〜2万円<br><span class="comparison__note">(永続)</span></td>
+                            <td class="comparison__cell">1万円〜<br><span class="comparison__note">(管理費)</span></td>
+                            <td class="comparison__cell">1,000円〜</td>
+                        </tr>
+                        <tr>
+                            <td class="comparison__item">契約期間・縛り</td>
+                            <td class="comparison__cell comparison__cell--websaku">
+                                <strong>なし<br><span class="comparison__note">(縛り一切なし)</span></strong>
+                            </td>
+                            <td class="comparison__cell">5年〜7年縛り<br><span class="comparison__note">(解約不可)</span></td>
+                            <td class="comparison__cell">特になし</td>
+                            <td class="comparison__cell">特になし</td>
+                        </tr>
+                        <tr>
+                            <td class="comparison__item">制作フロー・リスク</td>
+                            <td class="comparison__cell comparison__cell--websaku">
+                                <span class="comparison__badge comparison__badge--excellent">◎</span>
+                                <strong>デモを見てから契約<br><span class="comparison__note">(リスク0)</span></strong>
+                            </td>
+                            <td class="comparison__cell">
+                                <span class="comparison__badge comparison__badge--bad">×</span>
+                                契約後に制作開始
+                            </td>
+                            <td class="comparison__cell">
+                                <span class="comparison__badge comparison__badge--normal">△</span>
+                                着手金支払い後に制作
+                            </td>
+                            <td class="comparison__cell">
+                                <span class="comparison__badge comparison__badge--bad">×</span>
+                                完成しないリスクあり
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="comparison__item">サイトの所有権</td>
+                            <td class="comparison__cell comparison__cell--websaku">
+                                <span class="comparison__badge comparison__badge--excellent">◎</span>
+                                <strong>あなたの資産</strong>
+                            </td>
+                            <td class="comparison__cell">
+                                <span class="comparison__badge comparison__badge--bad">×</span>
+                                リース会社のもの<br><span class="comparison__note">(解約で消滅)</span>
+                            </td>
+                            <td class="comparison__cell">
+                                <span class="comparison__badge comparison__badge--normal">△</span>
+                                契約による
+                            </td>
+                            <td class="comparison__cell">
+                                <span class="comparison__badge comparison__badge--good">◯</span>
+                                自分
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="comparison__item">修正対応</td>
+                            <td class="comparison__cell comparison__cell--websaku">
+                                <strong>スポット対応<br><span class="comparison__note">(1回5,000円)</span></strong>
+                            </td>
+                            <td class="comparison__cell">月額内で対応<br><span class="comparison__note">(遅い場合も)</span></td>
+                            <td class="comparison__cell">都度見積もり<br><span class="comparison__note">(高額)</span></td>
+                            <td class="comparison__cell">すべて自分</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQセクション -->
+    <section class="section section--faq">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">よくある質問</h2>
+                <p class="section__subtitle">お客様からよくいただくご質問</p>
+            </div>
+            
+            <div class="faq__list">
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">本当に5万円でWebサイトが作れますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>はい、5万円（税別）の買い切り価格でWebサイトを制作いたします。追加の月額費用は一切かかりません。無駄な工程を省き、独自の型を採用することで、高品質を維持しながら低価格を実現しています。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">月額費用は本当に0円ですか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>はい、月額ランニングコストは0円です。サブスク契約は一切ありませんので、一度お支払いいただければ、その後は追加費用は発生しません。サイトはお客様の資産として所有していただけます。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">「先行提案型」とは何ですか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>完成したデザインを無料で制作・提示し、お客様に確認していただいてから契約を決めていただく方式です。長引くヒアリングや打ち合わせを省き、「作ってみないと分からない」リスクをゼロにしました。完成品を見て納得してから購入できるため、制作リスクは完全にゼロです。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">契約期間の縛りはありますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>いいえ、契約期間の縛りは一切ありません。買い切り価格ですので、いつでも自由にご利用いただけます。解約の手続きも不要です。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">サイトの所有権は誰にありますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>サイトは完全にお客様の資産として所有していただけます。解約で消滅することもなく、店舗のデジタル資産として永続的にご利用いただけます。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">修正や更新はできますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>はい、スポット対応で修正・更新を承っております。1回あたり5,000円（税別）で対応いたします。必要な時だけご依頼いただけるため、無駄な費用はかかりません。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">どのような業種に対応していますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>飲食店や小規模事業者に特化したサービスとなっております。店舗運営に不可欠な機能を搭載し、集客に強いデザイン型を採用しています。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question" type="button">
+                        <span class="faq-item__text">無料デモの制作にはどのくらいかかりますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>お問い合わせいただいてから、最短で数日でデモサイトを制作・提示いたします。完成したデザインを確認していただき、納得してから契約を決めていただけます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="section section--contact">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">お問い合わせ</h2>
+                <p class="section__subtitle">まずは無料相談から。お気軽にお問い合わせください</p>
+            </div>
+            
+            <div class="contact__content">
+                <form class="contact-form" id="contactForm">
+                    <div class="contact-form__row">
+                        <div class="contact-form__group">
+                            <label for="name" class="contact-form__label">お名前 <span class="contact-form__required">必須</span></label>
+                            <input type="text" id="name" name="name" class="contact-form__input" required>
+                        </div>
+                        
+                        <div class="contact-form__group">
+                            <label for="email" class="contact-form__label">メールアドレス <span class="contact-form__required">必須</span></label>
+                            <input type="email" id="email" name="email" class="contact-form__input" required>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form__group">
+                        <label for="company" class="contact-form__label">会社名・店舗名</label>
+                        <input type="text" id="company" name="company" class="contact-form__input">
+                    </div>
+                    
+                    <div class="contact-form__group">
+                        <label for="phone" class="contact-form__label">電話番号</label>
+                        <input type="tel" id="phone" name="phone" class="contact-form__input">
+                    </div>
+                    
+                    <div class="contact-form__group">
+                        <label for="plan" class="contact-form__label">ご希望のプラン</label>
+                        <select id="plan" name="plan" class="contact-form__input">
+                            <option value="">選択してください</option>
+                            <option value="standard">スタンダード</option>
+                            <option value="premium">プレミアム</option>
+                            <option value="enterprise">エンタープライズ</option>
+                        </select>
+                    </div>
+                    
+                    <div class="contact-form__group">
+                        <label for="message" class="contact-form__label">お問い合わせ内容 <span class="contact-form__required">必須</span></label>
+                        <textarea id="message" name="message" rows="6" class="contact-form__input contact-form__textarea" required></textarea>
+                    </div>
+                    
+                    <div class="contact-form__submit">
+                        <button type="submit" class="btn btn--primary btn--large">送信する</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <img src="images/logo.png" alt="WebSaku" class="footer__logo-img">
+                </div>
+                <p class="footer__copyright">&copy; 2026 WebSaku. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // スムーズスクロール
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = document.querySelector('.header').offsetHeight;
+                    const targetPosition = target.offsetTop - headerHeight;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ハンバーガーメニューのトグル機能
+        const menuToggle = document.getElementById('menuToggle');
+        const headerNav = document.getElementById('headerNav');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            headerNav.classList.toggle('active');
+        });
+
+        // メニューリンクをクリックしたらメニューを閉じる
+        const navLinks = document.querySelectorAll('.header__nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                headerNav.classList.remove('active');
+            });
+        });
+
+        // スクロール時のヘッダー背景変更
+        let lastScroll = 0;
+        const header = document.querySelector('.header');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 50) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.15)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // お問い合わせフォーム送信
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('お問い合わせありがとうございます。内容を確認次第、ご連絡いたします。');
+                this.reset();
+            });
+        }
+
+        // FAQアコーディオン
+        const faqQuestions = document.querySelectorAll('.faq-item__question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', function() {
+                const faqItem = this.closest('.faq-item');
+                const isActive = faqItem.classList.contains('active');
+                
+                // 他のFAQを閉じる
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // クリックしたFAQを開く/閉じる
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
