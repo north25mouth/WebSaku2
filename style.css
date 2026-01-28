@@ -471,7 +471,8 @@ body {
         justify-content: center;
         align-items: center;
         margin: 30px 0 -40px 0;
-        gap: 10px;
+        gap: 0;
+        padding: 0 12px; /* 画面端のはみ出し防止 */
     }
 
     /* スマホ版：端末画像をバッジの下に表示 */
@@ -521,11 +522,13 @@ body {
     }
 
     .hero__badge {
-        width: 150px; /* スマホ版でバッジを大きく */
+        width: 150px; /* 既定（スマホでも大きめ） */
     }
 
+    /* スマホ版：3枚横並びでも収まるよう“少し重ねる” */
     .hero__badges--mobile .hero__badge {
-        width: 150px; /* スマホ版のバッジサイズ */
+        width: 140px;
+        margin: 0 -14px; /* 透過余白が重なってOKとのことなので重ねる */
     }
 
     .hero__cta-buttons {
